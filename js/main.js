@@ -1,6 +1,6 @@
 /// Search functionality
-// Commit note: updated for commit on 2026-09-24
-console.log('Commit: 2026-09-24');
+// Commit note: updated for commit on 2026-12-31
+console.log('Commit: 2026-12-31');
 const searchInput = document.querySelector('nav input');
 
 if (searchInput) {
